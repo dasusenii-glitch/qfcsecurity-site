@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QFC Security</title>
+<meta name="claude:search" content="The home page of an educational website about post-quantum cryptography. It introduces what post-quantum cryptography is and why it matters, over a large illustration of a lattice of points. Deep blue hero band with magenta accents and a short row of key facts, like a modern security learning portal.">
+<meta name="description" content="QFC Security: learn post-quantum cryptography, the new encryption built to stay secure against quantum computers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--band:#0b1f4b;--bandInk:#f4f6fb;--bandSoft:#b9c3dd;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0b1f4b,#e9edf7);--soft:light-dark(#4a5675,#a9b4d0);--line:light-dark(#dfe4ef,#1c2a52);--panel:light-dark(#f3f5fa,#0d1a3d);--hot:#e0115f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.band{background:var(--band);color:var(--bandInk)}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:22px 0}
+.logo{font:700 22px/1 "Red Hat Display",sans-serif;text-decoration:none;color:var(--bandInk)}
+.logo b{color:var(--hot)}
+nav ul{display:flex;flex-wrap:wrap;gap:6px 26px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--bandSoft)}
+nav ul a:hover,nav ul a:focus-visible{color:var(--bandInk)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(28px,6vw,72px) 0 clamp(40px,7vw,88px)}
+h1{font:700 clamp(36px,5.2vw,58px)/1.05 "Red Hat Display",sans-serif;margin:0 0 22px;letter-spacing:-.01em}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--bandSoft);max-width:34em;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font:500 16px "Red Hat Display",sans-serif;text-decoration:none}
+.btn.p{background:var(--hot);color:#fff}
+.btn.s{border:1.5px solid #3a4d80;color:var(--bandInk)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.art{width:100%;height:auto;display:block}
+.art .dots circle{fill:#6f82b8}
+.art .vec{stroke:#f4f6fb;stroke-width:3;stroke-linecap:round}
+.art .org{fill:#f4f6fb}
+.art .hint{stroke:var(--hot);stroke-width:2;stroke-dasharray:5 5}
+.art .near{fill:none;stroke:#f4f6fb;stroke-width:2.5}
+.art .tgt{fill:var(--hot)}
+.art text{fill:#c9d2ea;font:500 15px "Red Hat Text",sans-serif}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);padding:clamp(40px,6vw,72px) 0}
+.fact strong{display:block;font:700 clamp(30px,3.6vw,44px)/1.05 "Red Hat Display",sans-serif;margin-bottom:10px}
+.fact strong em{font-style:normal;color:var(--hot)}
+.fact p{margin:0;color:var(--soft)}
+.soon{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.soon .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline;justify-content:space-between;padding-top:36px;padding-bottom:36px}
+.soon h2{font:700 clamp(22px,2.4vw,28px)/1.2 "Red Hat Display",sans-serif;margin:0}
+.soon p{margin:0;color:var(--soft);max-width:38em}
+footer{padding:28px 0 40px;color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="band">
+<div class="wrap">
+<nav aria-label="Main">
+<a class="logo" href="#">QFC<b>Security</b></a>
+<ul><li><a href="#why">Why it matters</a></li><li><a href="#learn">Learn</a></li></ul>
+</nav>
+<section class="hero">
+<div>
+<h1>Encryption that outlasts the quantum computer</h1>
+<p class="lead lede">Post-quantum cryptography is the new generation of encryption, built to stay secure even against quantum computers. QFC Security explains it in plain language, from the first idea to a real migration plan.</p>
+<div class="cta"><a class="btn p" href="#learn">Start learning</a><a class="btn s" href="#why">Why it matters</a></div>
+</div>
+<svg class="art" viewBox="0 0 640 460" role="img" aria-label="A lattice of points with a target point and the closest lattice point to it">
+<g class="dots"><circle cx="8" cy="240" r="3.2"/><circle cx="32" cy="298" r="3.2"/><circle cx="56" cy="356" r="3.2"/><circle cx="80" cy="414" r="3.2"/><circle cx="104" cy="472" r="3.2"/><circle cx="0" cy="82" r="3.2"/><circle cx="24" cy="140" r="3.2"/><circle cx="48" cy="198" r="3.2"/><circle cx="72" cy="256" r="3.2"/><circle cx="96" cy="314" r="3.2"/><circle cx="120" cy="372" r="3.2"/><circle cx="144" cy="430" r="3.2"/><circle cx="168" cy="488" r="3.2"/><circle cx="40" cy="40" r="3.2"/><circle cx="64" cy="98" r="3.2"/><circle cx="88" cy="156" r="3.2"/><circle cx="112" cy="214" r="3.2"/><circle cx="136" cy="272" r="3.2"/><circle cx="160" cy="330" r="3.2"/><circle cx="184" cy="388" r="3.2"/><circle cx="208" cy="446" r="3.2"/><circle cx="80" cy="-2" r="3.2"/><circle cx="104" cy="56" r="3.2"/><circle cx="128" cy="114" r="3.2"/><circle cx="152" cy="172" r="3.2"/><circle cx="176" cy="230" r="3.2"/><circle cx="200" cy="288" r="3.2"/><circle cx="224" cy="346" r="3.2"/><circle cx="248" cy="404" r="3.2"/><circle cx="272" cy="462" r="3.2"/><circle cx="144" cy="14" r="3.2"/><circle cx="168" cy="72" r="3.2"/><circle cx="192" cy="130" r="3.2"/><circle cx="216" cy="188" r="3.2"/><circle cx="240" cy="246" r="3.2"/><circle cx="264" cy="304" r="3.2"/><circle cx="288" cy="362" r="3.2"/><circle cx="312" cy="420" r="3.2"/><circle cx="336" cy="478" r="3.2"/><circle cx="208" cy="30" r="3.2"/><circle cx="232" cy="88" r="3.2"/><circle cx="256" cy="146" r="3.2"/><circle cx="280" cy="204" r="3.2"/><circle cx="304" cy="262" r="3.2"/><circle cx="328" cy="320" r="3.2"/><circle cx="352" cy="378" r="3.2"/><circle cx="376" cy="436" r="3.2"/><circle cx="400" cy="494" r="3.2"/><circle cx="272" cy="46" r="3.2"/><circle cx="296" cy="104" r="3.2"/><circle cx="320" cy="162" r="3.2"/><circle cx="344" cy="220" r="3.2"/><circle cx="368" cy="278" r="3.2"/><circle cx="392" cy="336" r="3.2"/><circle cx="416" cy="394" r="3.2"/><circle cx="440" cy="452" r="3.2"/><circle cx="312" cy="4" r="3.2"/><circle cx="336" cy="62" r="3.2"/><circle cx="360" cy="120" r="3.2"/><circle cx="384" cy="178" r="3.2"/><circle cx="408" cy="236" r="3.2"/><circle cx="432" cy="294" r="3.2"/><circle cx="456" cy="352" r="3.2"/><circle cx="480" cy="410" r="3.2"/><circle cx="504" cy="468" r="3.2"/><circle cx="376" cy="20" r="3.2"/><circle cx="400" cy="78" r="3.2"/><circle cx="424" cy="136" r="3.2"/><circle cx="448" cy="194" r="3.2"/><circle cx="472" cy="252" r="3.2"/><circle cx="496" cy="310" r="3.2"/><circle cx="520" cy="368" r="3.2"/><circle cx="544" cy="426" r="3.2"/><circle cx="568" cy="484" r="3.2"/><circle cx="440" cy="36" r="3.2"/><circle cx="464" cy="94" r="3.2"/><circle cx="488" cy="152" r="3.2"/><circle cx="512" cy="210" r="3.2"/><circle cx="536" cy="268" r="3.2"/><circle cx="560" cy="326" r="3.2"/><circle cx="584" cy="384" r="3.2"/><circle cx="608" cy="442" r="3.2"/><circle cx="632" cy="500" r="3.2"/><circle cx="504" cy="52" r="3.2"/><circle cx="528" cy="110" r="3.2"/><circle cx="552" cy="168" r="3.2"/><circle cx="576" cy="226" r="3.2"/><circle cx="600" cy="284" r="3.2"/><circle cx="624" cy="342" r="3.2"/><circle cx="648" cy="400" r="3.2"/><circle cx="672" cy="458" r="3.2"/><circle cx="568" cy="68" r="3.2"/><circle cx="592" cy="126" r="3.2"/><circle cx="616" cy="184" r="3.2"/><circle cx="640" cy="242" r="3.2"/><circle cx="664" cy="300" r="3.2"/><circle cx="688" cy="358" r="3.2"/><circle cx="632" cy="84" r="3.2"/><circle cx="656" cy="142" r="3.2"/><circle cx="680" cy="200" r="3.2"/><circle cx="696" cy="100" r="3.2"/></g>
+<line class="vec" x1="280" y1="204" x2="344" y2="220"/>
+<line class="vec" x1="280" y1="204" x2="304" y2="262"/>
+<circle class="org" cx="280" cy="204" r="6"/>
+<line class="hint" x1="475" y1="337" x2="456" y2="352"/>
+<circle class="near" cx="456" cy="352" r="9"/>
+<circle class="tgt" cx="475" cy="337" r="7"/>
+<text x="491" y="329">target</text>
+<text x="442" y="382" text-anchor="middle">closest lattice point?</text>
+<text x="268" y="230" text-anchor="end">basis</text>
+</svg>
+</section>
+</div>
+</div>
+<main class="wrap">
+<section class="facts" id="why" aria-label="Why it matters">
+<div class="fact"><strong>Harvest <em>now</em></strong><p>Data encrypted today can be recorded and decrypted later, once a large quantum computer exists.</p></div>
+<div class="fact"><strong>3 standards</strong><p>NIST published its first post-quantum standards, ML-KEM, ML-DSA and SLH-DSA, in August 2024.</p></div>
+<div class="fact"><strong>2030 <em>&amp;</em> 2035</strong><p>NIST plans to deprecate RSA and elliptic-curve cryptography after 2030 and disallow them after 2035.</p></div>
+</section>
+</main>
+<section class="soon" id="learn">
+<div class="wrap">
+<h2>Lessons are on the way</h2>
+<p>Short, friendly guides to the quantum threat, the math behind the new algorithms and how to move your systems over.</p>
+</div>
+</section>
+<footer><div class="wrap"><span>&copy; 2026 QFC Security</span><span>qfcsecurity.com</span></div></footer>
+</body>
+</html>
