@@ -10,7 +10,7 @@ a{color:var(--hotInk)}
 .band{background:var(--band);color:var(--bandInk)}
 .band a{color:inherit}
 nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:22px 0}
-.logo{font:700 22px/1 "Red Hat Display",sans-serif;text-decoration:none}
+.logo{font:700 22px/1 "Red Hat Display",sans-serif;text-decoration:none;display:inline-flex;align-items:center;gap:10px}.logo img{display:block;width:40px;height:auto}
 .logo b{color:var(--hot)}
 nav ul{display:flex;flex-wrap:wrap;gap:6px 26px;list-style:none;margin:0;padding:0;font-size:15px}
 nav ul a{text-decoration:none;color:var(--bandSoft)!important}
