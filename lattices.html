@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the new encryption works | QFC Security</title>
+<meta name="claude:search" content="Lesson 2 of 4 on the QFC Security post-quantum cryptography site: How the new encryption works. A plain-language explainer for managers, with a short summary box, headings and links to the previous and next lessons.">
+<meta name="description" content="The math behind it, in plain words.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="band"><div class="wrap"><nav aria-label="Main"><a class="logo" href="index.html">QFC<b>Security</b></a><ul><li><a href="index.html">Home</a></li><li><a href="index.html#lessons">Lessons</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="quiz.html">Readiness quiz</a></li></ul></nav>
+<header class="lhead"><div class="prog" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div><p class="step">Lesson 2 of 4</p><h1>How the new encryption works</h1><p class="lede">The math behind it, in plain words.</p></header>
+</div></div>
+<main><article class="wrap narrow"><div class="short"><strong>In short</strong><p>The new methods swap the old math for different hard problems that quantum computers have no known shortcut for. The main family is built on lattices.</p></div>
+<h2>A new kind of hard problem</h2>
+<p>Post-quantum cryptography means ordinary software that runs on the computers and phones you already have. It is not the same as quantum cryptography, which needs special hardware. The trick is to build on puzzles that neither ordinary nor quantum computers can solve quickly.</p>
+<h2>Lattices: hiding a secret in noise</h2>
+<p>A lattice is a regular grid of points, stretched out across hundreds of dimensions. Some questions about these grids, such as finding the point closest to a given spot, are extremely hard to answer.</p>
+<p>The everyday version is a problem called <strong>Learning With Errors</strong>. Picture a set of simple equations where every answer has had a small random error added. Without the errors, a student could solve them. With the errors, recovering the hidden values becomes practically impossible. The secret key is the hidden values; the public key is the noisy equations.</p>
+<p>NIST&rsquo;s two main new standards, ML-KEM and ML-DSA, use a structured version called module lattices. That is what the &ldquo;ML&rdquo; in their names means.</p>
+<h2>Other families, as insurance</h2>
+<h3>Hash-based signatures</h3>
+<p>These rely only on hash functions, one of the best-understood tools in cryptography. They are a cautious backup, with the trade-off of larger signatures. SLH-DSA is the standardized example.</p>
+<h3>Code-based encryption</h3>
+<p>These build on error-correcting codes, the same idea that lets a scratched disc still play. HQC, selected by NIST in 2025, is a backup in case a weakness is ever found in lattices.</p>
+<h2>Two jobs, two tools</h2>
+<ul><li>A <strong>key encapsulation mechanism</strong> (KEM) lets two parties agree a shared secret key. It replaces RSA and elliptic-curve key exchange.</li>
+<li>A <strong>digital signature</strong> proves who created something and that it wasn&rsquo;t changed. It replaces RSA and elliptic-curve signatures in certificates and software updates.</li></ul>
+<div class="note">You don&rsquo;t need the math to manage the change. What matters is that several unrelated families exist, so one breakthrough can&rsquo;t knock them all out.</div><nav class="pn" aria-label="Lesson navigation"><a href="quantum-threat.html">&larr; Lesson 1: The quantum threat</a><a href="standards.html">Lesson 3: The NIST standards &rarr;</a></nav></article></main>
+<footer><div class="wrap"><span>&copy; 2026 QFC Security</span><span>Facts checked against NIST sources, December 2026</span></div></footer>
+
+</body>
+</html>

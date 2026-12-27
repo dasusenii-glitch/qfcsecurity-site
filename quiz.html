@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Readiness quiz | QFC Security</title>
+<meta name="claude:search" content="Readiness quiz on the QFC Security post-quantum cryptography site. Managers answer six multiple-choice questions about their organization's encryption inventory, data, ownership, vendors, hybrid key exchange and crypto-agility, then see a score out of 12 with a band and their first steps.">
+<meta name="description" content="Six questions to see how ready your organization is for post-quantum cryptography.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="band"><div class="wrap"><nav aria-label="Main"><a class="logo" href="index.html">QFC<b>Security</b></a><ul><li><a href="index.html">Home</a></li><li><a href="index.html#lessons">Lessons</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="quiz.html" aria-current="page">Readiness quiz</a></li></ul></nav>
+<header class="lhead"><h1>How quantum-ready are you?</h1><p class="lede">Six plain questions about your organization. You get a score out of 12 and the first steps to take. Your answers stay in your browser and aren&rsquo;t sent anywhere.</p></header>
+</div></div>
+<main><article class="wrap narrow"><form id="quiz" novalidate><fieldset id="f0"><legend>1. Do you know where your organization uses encryption, including inside vendor products?</legend><label class="opt"><input type="radio" name="q0" value="2" required> <span>Yes, we keep a list</span></label><label class="opt"><input type="radio" name="q0" value="1" required> <span>Partly</span></label><label class="opt"><input type="radio" name="q0" value="0" required> <span>No, or I don&rsquo;t know</span></label></fieldset><fieldset id="f1"><legend>2. Do you know which of your data must stay confidential for five years or more?</legend><label class="opt"><input type="radio" name="q1" value="2" required> <span>Yes</span></label><label class="opt"><input type="radio" name="q1" value="1" required> <span>Roughly</span></label><label class="opt"><input type="radio" name="q1" value="0" required> <span>No</span></label></fieldset><fieldset id="f2"><legend>3. Is someone responsible for your move to post-quantum encryption?</legend><label class="opt"><input type="radio" name="q2" value="2" required> <span>Yes, a named owner</span></label><label class="opt"><input type="radio" name="q2" value="1" required> <span>Informally</span></label><label class="opt"><input type="radio" name="q2" value="0" required> <span>No</span></label></fieldset><fieldset id="f3"><legend>4. Have you asked your key vendors when they will support the NIST standards?</legend><label class="opt"><input type="radio" name="q3" value="2" required> <span>Most of them</span></label><label class="opt"><input type="radio" name="q3" value="1" required> <span>Some of them</span></label><label class="opt"><input type="radio" name="q3" value="0" required> <span>Not yet</span></label></fieldset><fieldset id="f4"><legend>5. Do your websites and connections use hybrid post-quantum key exchange where it&rsquo;s offered?</legend><label class="opt"><input type="radio" name="q4" value="2" required> <span>Yes, where supported</span></label><label class="opt"><input type="radio" name="q4" value="1" required> <span>We&rsquo;re testing it</span></label><label class="opt"><input type="radio" name="q4" value="0" required> <span>No, or I don&rsquo;t know</span></label></fieldset><fieldset id="f5"><legend>6. Can your systems switch encryption methods through settings rather than rewrites?</legend><label class="opt"><input type="radio" name="q5" value="2" required> <span>Mostly</span></label><label class="opt"><input type="radio" name="q5" value="1" required> <span>Some can</span></label><label class="opt"><input type="radio" name="q5" value="0" required> <span>No, or I don&rsquo;t know</span></label></fieldset>
+<p id="err" class="err" role="alert" hidden>Please answer every question to see your score.</p>
+<div class="cta"><button class="btn p" type="submit">See my score</button><button class="btn s" type="reset" style="color:var(--ink)!important;border-color:var(--line)">Start over</button></div></form>
+<section id="result" hidden aria-live="polite"><p class="score" id="score"></p><h2 id="band" style="margin:0 0 8px"></h2><p id="summary"></p><h3>Your first steps</h3><ul id="tips"></ul><p><a href="quantum-threat.html">Revisit the lessons</a> for the background behind each step.</p></section>
+<nav class="pn" aria-label="Lesson navigation"><a href="migration.html">&larr; Lesson 4: Moving your organization over</a><a href="index.html">Home &rarr;</a></nav></article></main>
+<footer><div class="wrap"><span>&copy; 2026 QFC Security</span><span>Facts checked against NIST sources, December 2026</span></div></footer>
+<script>{
+const tips=["Start a list of where you use encryption: websites, VPNs, email, devices and vendor products. Lesson 4 shows what to include.","Identify your long-lived data, such as contracts, health or customer records. It is exposed to harvest now, decrypt later today.","Name one person or team to own the plan, with NIST&rsquo;s 2030 and 2035 dates on the calendar.","Ask your main suppliers when they will support ML-KEM and ML-DSA, and add it to new contracts.","Ask your IT team or hosting provider whether hybrid key exchange with ML-KEM can be switched on.","Make crypto-agility a requirement for new systems, so the next change is a setting, not a project."];
+const bands=[[0,"Just starting","Most organizations are here. A few early steps will put you ahead of the deadlines."],[5,"Getting there","You have a base to build on. Close the gaps below to turn it into a plan."],[9,"Well on the way","You are ahead of most. Keep vendors and timelines on track, and recheck as standards arrive."]];
+const f=document.getElementById("quiz"),r=document.getElementById("result"),e=document.getElementById("err");
+f.addEventListener("submit",ev=>{ev.preventDefault();let s=0,miss=false,weak=[],mid=[];
+for(let i=0;i<tips.length;i++){const c=f.querySelector('input[name="q'+i+'"]:checked');if(!c){miss=true;continue}const v=+c.value;s+=v;if(v===0)weak.push(i);else if(v===1)mid.push(i)}
+if(miss){e.hidden=false;r.hidden=true;return}e.hidden=true;
+let b=bands[0];for(const x of bands)if(s>=x[0])b=x;
+document.getElementById("score").textContent=s+" / 12";document.getElementById("band").textContent=b[1];document.getElementById("summary").textContent=b[2];
+const list=weak.concat(mid).slice(0,3),ul=document.getElementById("tips");ul.innerHTML="";
+(list.length?list.map(i=>tips[i]):["Keep your list of systems and vendors current, and plan for larger keys and signatures in testing."]).forEach(t=>{const li=document.createElement("li");li.innerHTML=t;ul.appendChild(li)});
+r.hidden=false;r.scrollIntoView({block:"start"})});
+f.addEventListener("reset",()=>{r.hidden=true;e.hidden=true});
+}</script>
+</body>
+</html>

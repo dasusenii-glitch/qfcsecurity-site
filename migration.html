@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving your organization over | QFC Security</title>
+<meta name="claude:search" content="Lesson 4 of 4 on the QFC Security post-quantum cryptography site: Moving your organization over. A plain-language explainer for managers, with a short summary box, headings and links to the previous and next lessons.">
+<meta name="description" content="How a company actually makes the switch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="band"><div class="wrap"><nav aria-label="Main"><a class="logo" href="index.html">QFC<b>Security</b></a><ul><li><a href="index.html">Home</a></li><li><a href="index.html#lessons">Lessons</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="quiz.html">Readiness quiz</a></li></ul></nav>
+<header class="lhead"><div class="prog" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><p class="step">Lesson 4 of 4</p><h1>Moving your organization over</h1><p class="lede">How a company actually makes the switch.</p></header>
+</div></div>
+<main><article class="wrap narrow"><div class="short"><strong>In short</strong><p>Find where you use encryption, protect long-lived data first, turn on hybrid protection where it&rsquo;s offered, and press vendors for dates.</p></div>
+<h2>1. Find your encryption</h2>
+<p>Make a list of everywhere you rely on public-key cryptography: websites and APIs, VPNs, email, remote access, code signing, certificates, hardware security modules, smart cards, and the products and vendors behind each. You can&rsquo;t replace what you haven&rsquo;t found.</p>
+<h2>2. Put long-lived data first</h2>
+<p>Rank systems by how long their data must stay secret and how hard they are to change. Key exchange usually comes before signatures, because recorded traffic can be unlocked later, while a forged signature only matters once a quantum computer exists.</p>
+<h2>3. Use hybrid protection</h2>
+<p>A hybrid setup combines today&rsquo;s method with a post-quantum one, so a connection stays safe as long as either holds. Major browsers and content delivery networks already support hybrid key exchange that pairs X25519 with ML-KEM-768. Often it is a setting to switch on.</p>
+<h2>4. Ask your vendors</h2>
+<p>Much of your encryption lives inside products you buy. Ask suppliers when they will support ML-KEM and ML-DSA, and make it part of new contracts.</p>
+<h2>5. Build in flexibility</h2>
+<p>Aim for systems where an algorithm can be swapped through settings rather than rewrites. This is called crypto-agility, and it will matter again the next time standards change.</p>
+<h2>6. Test for size and speed</h2>
+<p>Post-quantum keys and signatures are larger than today&rsquo;s. Check that networks, certificates and storage cope before you roll out widely.</p>
+<h2>7. Name an owner</h2>
+<p>Give one person or team responsibility for the plan, with the NIST 2030 and 2035 dates on the calendar.</p>
+<div class="note">Ready to see where you stand? The readiness quiz turns these steps into six questions and a score.</div><nav class="pn" aria-label="Lesson navigation"><a href="standards.html">&larr; Lesson 3: The NIST standards</a><a href="quiz.html">Take the readiness quiz &rarr;</a></nav></article></main>
+<footer><div class="wrap"><span>&copy; 2026 QFC Security</span><span>Facts checked against NIST sources, December 2026</span></div></footer>
+
+</body>
+</html>

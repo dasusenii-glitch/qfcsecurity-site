@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The quantum threat | QFC Security</title>
+<meta name="claude:search" content="Lesson 1 of 4 on the QFC Security post-quantum cryptography site: The quantum threat. A plain-language explainer for managers, with a short summary box, headings and links to the previous and next lessons.">
+<meta name="description" content="Why today’s encryption is at risk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="band"><div class="wrap"><nav aria-label="Main"><a class="logo" href="index.html">QFC<b>Security</b></a><ul><li><a href="index.html">Home</a></li><li><a href="index.html#lessons">Lessons</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="quiz.html">Readiness quiz</a></li></ul></nav>
+<header class="lhead"><div class="prog" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><p class="step">Lesson 1 of 4</p><h1>The quantum threat</h1><p class="lede">Why today’s encryption is at risk.</p></header>
+</div></div>
+<main><article class="wrap narrow"><div class="short"><strong>In short</strong><p>Quantum computers will one day break the public-key encryption that protects almost everything online. Data copied today can be unlocked then, so the risk starts now.</p></div>
+<h2>The encryption at risk</h2>
+<p>Every time you visit a secure website, join a VPN or sign a document, public-key cryptography does two jobs. It lets two parties agree on a secret key over an open network, and it proves who sent a message. The common types are <strong>RSA</strong> and <strong>elliptic-curve cryptography</strong>.</p>
+<p>Both rely on math problems that ordinary computers can&rsquo;t solve in any useful time: factoring very large numbers, and a related problem called the discrete logarithm.</p>
+<h2>What a quantum computer changes</h2>
+<p>In 1994 the mathematician Peter Shor showed that a large, reliable quantum computer could solve both problems quickly. Such a machine would break RSA and elliptic-curve cryptography outright, and bigger keys would not save them.</p>
+<p>Not everything falls. Symmetric encryption such as <strong>AES</strong>, which protects data once a key is agreed, is only weakened. Using large keys such as AES-256 keeps it safe.</p>
+<div class="scroll"><table><tr><th>Tool</th><th>Used for</th><th>Quantum impact</th></tr>
+<tr><td>RSA, elliptic curves</td><td>Agreeing keys, digital signatures</td><td>Broken</td></tr>
+<tr><td>AES</td><td>Encrypting the data itself</td><td>Weakened; large keys stay safe</td></tr>
+<tr><td>SHA-2, SHA-3 hashes</td><td>Fingerprints of data</td><td>Weakened a little; stay safe</td></tr></table></div>
+<h2>Why act before the machine exists</h2>
+<p>No quantum computer today can break real keys, and nobody knows exactly when one will. Three timelines matter:</p>
+<ul><li>How long your data must stay secret.</li><li>How long it will take you to switch.</li><li>How long until a capable quantum computer exists.</li></ul>
+<p>If the first two together are longer than the third, you are already behind. And because attackers can <strong>harvest now and decrypt later</strong>, data sent today is exposed the day that machine arrives.</p>
+<div class="note">The question for a manager is not &ldquo;when will quantum computers arrive?&rdquo; but &ldquo;how long must our secrets last, and how long will our switch take?&rdquo;</div><nav class="pn" aria-label="Lesson navigation"><a href="index.html">&larr; Home</a><a href="lattices.html">Lesson 2: How the new encryption works &rarr;</a></nav></article></main>
+<footer><div class="wrap"><span>&copy; 2026 QFC Security</span><span>Facts checked against NIST sources, December 2026</span></div></footer>
+
+</body>
+</html>

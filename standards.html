@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The NIST standards | QFC Security</title>
+<meta name="claude:search" content="Lesson 3 of 4 on the QFC Security post-quantum cryptography site: The NIST standards. A plain-language explainer for managers, with a short summary box, headings and links to the previous and next lessons.">
+<meta name="description" content="What NIST picked, and what comes next.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="band"><div class="wrap"><nav aria-label="Main"><a class="logo" href="index.html">QFC<b>Security</b></a><ul><li><a href="index.html">Home</a></li><li><a href="index.html#lessons">Lessons</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="quiz.html">Readiness quiz</a></li></ul></nav>
+<header class="lhead"><div class="prog" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><p class="step">Lesson 3 of 4</p><h1>The NIST standards</h1><p class="lede">What NIST picked, and what comes next.</p></header>
+</div></div>
+<main><article class="wrap narrow"><div class="short"><strong>In short</strong><p>NIST published the first three post-quantum standards in August 2024. ML-KEM protects key exchange; ML-DSA and SLH-DSA protect signatures. More are on the way.</p></div>
+<h2>The three published standards</h2>
+<p>The U.S. National Institute of Standards and Technology (NIST) ran an open, worldwide competition from 2016. On August 13, 2024 it approved its first three post-quantum standards.</p>
+<div class="scroll"><table><tr><th>Standard</th><th>Name</th><th>Job</th></tr>
+<tr><td>FIPS 203</td><td>ML-KEM</td><td>Agreeing keys; the main replacement for key exchange</td></tr>
+<tr><td>FIPS 204</td><td>ML-DSA</td><td>Digital signatures; the main choice</td></tr>
+<tr><td>FIPS 205</td><td>SLH-DSA</td><td>Digital signatures; a cautious, hash-based backup</td></tr></table></div>
+<p>Each comes in a few strength levels. For ML-KEM they are ML-KEM-512, ML-KEM-768 and ML-KEM-1024, and ML-KEM-768 is the common default. ML-DSA has ML-DSA-44, ML-DSA-65 and ML-DSA-87.</p>
+<h2>Still to come</h2>
+<ul><li><strong>FN-DSA</strong>, based on an algorithm called FALCON, gives smaller signatures. NIST lists its standard as coming soon.</li>
+<li><strong>HQC</strong>, a code-based backup to ML-KEM, was selected in March 2025. Its standard is also still to come.</li>
+<li>NIST is also reviewing more signature schemes. In May 2026, nine advanced to the third round.</li></ul>
+<h2>The deadlines</h2>
+<p>NIST&rsquo;s transition report, NIST IR 8547, was finalized in October 2026. It says NIST will deprecate RSA, elliptic-curve and other quantum-vulnerable public-key algorithms after 2030, at every key strength, and disallow them under its standards after 2035. It adds that some systems may need to move key exchange sooner, because of harvest-now, decrypt-later risk.</p>
+<div class="note">Deprecated means you may still use it but should be moving off it. Disallowed means it no longer meets NIST&rsquo;s standards. Check the latest at the <a href="https://csrc.nist.gov/projects/post-quantum-cryptography">NIST Post-Quantum Cryptography project</a>.</div><nav class="pn" aria-label="Lesson navigation"><a href="lattices.html">&larr; Lesson 2: How the new encryption works</a><a href="migration.html">Lesson 4: Moving your organization over &rarr;</a></nav></article></main>
+<footer><div class="wrap"><span>&copy; 2026 QFC Security</span><span>Facts checked against NIST sources, December 2026</span></div></footer>
+
+</body>
+</html>
