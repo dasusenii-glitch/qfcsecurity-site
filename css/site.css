@@ -76,6 +76,22 @@ legend{font:700 18px/1.35 "Red Hat Display",sans-serif;padding:0 6px}
 .err{color:var(--hotInk);font-weight:700}
 footer{padding:28px 0 40px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.vis{margin:28px 0 8px;border-radius:16px;overflow:hidden;background:#0b1f4b}
+.vis svg{display:block;width:100%;height:auto}
+.vis .pn2{fill:#12295e}.vis .t{fill:#f4f6fb;font:700 20px "Red Hat Display",sans-serif}.vis .c{fill:#c9d2ea;font:500 15px "Red Hat Text",sans-serif}
+.vis .lk{fill:#f4f6fb}.vis .lks{stroke:#f4f6fb;stroke-width:6;fill:none}.vis .hot{fill:#e0115f}.vis .hots{stroke:#e0115f;stroke-width:6;fill:none}
+.vis .dot{fill:#6f82b8}.vis .fog{fill:#e0115f;opacity:.18}
+.tl{list-style:none;margin:28px 0;padding:0;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:0 0 18px 24px}.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--hot)}
+.tl b{display:block;font:700 17px "Red Hat Display",sans-serif;color:var(--hotInk)}
+.path{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:28px 0 8px;padding:0;counter-reset:s}
+.path li{counter-increment:s;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 8px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:15px}
+.path li::before{content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--hot);color:#fff;font:700 14px "Red Hat Display",sans-serif}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.offer{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.offer h3{font:700 22px/1.2 "Red Hat Display",sans-serif;margin:0 0 8px}
+.offer p{margin:0 0 10px;color:var(--soft)}.offer ul{margin:0;padding-left:1.2em}
+@media(max-width:860px){.offers{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:980px){.lessons{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.facts,.ask ol{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.lessons{grid-template-columns:minmax(0,1fr)}table{font-size:14px}}
